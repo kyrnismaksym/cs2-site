@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M0r1an — Гайди і паті</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">M0r1an<span>.CS2</span></a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="projects.html">Карти і тактики</a></li>
+          <li><a href="contact.html" class="active">Гайди і паті</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Корисні поради та пошук тіммейтів</h1>
+    <p class="section-subtitle">
+      Базові правила для стабільних перемог та анкета, якщо хочеш зіграти разом у Premier або Faceit.
+    </p>
+
+    <div class="contact-grid">
+      <section class="guides-list">
+        <h2>Міні-гайди для підняття рейтингу</h2>
+
+        <article class="card">
+          <span class="guide-tag">Економіка</span>
+          <h3>Не купуй зброю в нуль після програної пістолетки</h3>
+          <p>
+            Якщо програли перший раунд без встановлення бомби, краще зробити повне еко у другому раунді,
+            щоб у третьому вийти з повноцінним закупом (AK-47/M4 + броня та гранати).
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="guide-tag">Тренування</span>
+          <h3>15 хвилин розминки перед запуском матчу</h3>
+          <p>
+            Перед рейтинговою грою зайди на карту Aim Botz або Deathmatch: зроби 100 фрагів з AK-47
+            та потренуй контр-стрейфи, щоб не промахуватись у перших раундах.
+          </p>
+        </article>
+      </section>
+
+      <section class="card">
+        <h2>Заявка в паті</h2>
+        <p style="margin-bottom: 16px;">Залиш свої контакти, щоб зіграти ввечері з голосовим зв'язком.</p>
+
+        <form class="contact-form" action="#" method="post" onsubmit="event.preventDefault(); alert('Заявку прийнято! Скоро додамо тебе в лобі.');">
+          <div class="form-group">
+            <label for="nickname">Твій нікнейм у грі</label>
+            <input type="text" id="nickname" name="nickname" placeholder="Наприклад, s1mple_ua" required>
+          </div>
+
+          <div class="form-group">
+            <label for="role">Основна роль</label>
+            <select id="role" name="role">
+              <option value="rifler">Rifler (штурмовик)</option>
+              <option value="awp">AWPer (снайпер)</option>
+              <option value="support">Support (розкидка та допомога)</option>
+              <option value="igl">IGL (капітан)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="discord">Discord або посилання на Steam</label>
+            <textarea id="discord" name="discord" rows="3" placeholder="Напиши свій тег Discord або код друга в Steam..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn">Відправити заявку</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 M0r1an — Персональний сайт по CS2</p>
+      <p>Зверстано на CSS Grid та Flexbox</p>
+    </div>
+  </footer>
+
+</body>
+</html>
